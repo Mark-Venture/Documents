@@ -22,7 +22,7 @@ OR
 
 **Expansion Board Options:** 
 
-* [Freenove Breakout Board for ESP32 / ESP32-S3 WROVER WROOM](https://a.co/d/0g1QBTRy) Compatible with most every ESP32-S3 N16R8, including those that DO have a port for an external Antenna.  Please note, the ESP-S3 N16R8 will “hang over” the socket on this breakout board.  Center the ESP32 on the socket so that you have one set of exposed pins at the top, and one set at the bottom.  This will align the ESP32 properly.
+* alternative (CURRENTLY RECOMENDED)  is: [Freenove Breakout Board for ESP32 / ESP32-S3 WROVER WROOM](https://a.co/d/0g1QBTRy) Compatible with most every ESP32-S3 N16R8, including those that DO have a port for an external Antenna.  Please note, the ESP-S3 N16R8 will “hang over” the socket on this breakout board.  Center the ESP32 on the socket so that you have one set of exposed pins at the top, and one set at the bottom.  This will align the ESP32 properly.
 
 OR
   
